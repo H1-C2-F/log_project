@@ -1,0 +1,14 @@
+#include "formatter.h"
+#include <stdio.h>
+
+int main(void)
+{
+    Formatter_ptr form = Create_Formatter_Type("");
+    
+    char buff[1024] = {0};
+    Write_Formatter(form,"OK!","2015",__FILE__,"level",__LINE__,
+                    buff,
+                    1024);
+    printf("%s\n",buff);
+return 1;
+}

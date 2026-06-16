@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include "destination.h"
+
+int main(void)
+{
+    Destination_ptr des = Creat_Destination_File("a.txt");
+    Write_Destination(des,"OK!\n");
+    Write_Destination(des,"OK!\n");
+    Write_Destination(des,"OK!\n");
+    Write_Destination(des,"OK!\n");
+    Write_Destination(des,"OK!\n");
+    Free_Destination(des);
+} 

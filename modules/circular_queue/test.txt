@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include "circular_queue.h"
+int main(void)
+{
+    CircularQueue_ptr cir = Create_CircularQueue(100);
+
+    char * buff = "OK!";
+    En_CircularQueue(cir,buff);
+    char *a = De_CircularQueue(cir);
+            
+    printf("%s\n",a);        
+
+}
